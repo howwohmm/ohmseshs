@@ -1,18 +1,18 @@
 # noise&signal
 
-> what twitter knows. what your syllabus doesn't.
+> what twitter knows. what your syllabus does not.
 
-a weekly builder community at [your college] — run by **ohm.** (Om Mishra)
+a weekly builder community at [your college]. **ohm.** (Om Mishra) runs it.
 
-no teachers. no slides. just what's actually happening in tech right now.
+no teachers. no slides. only what happens in tech right now.
 
 ---
 
 ## what this is
 
 noise&signal is a casual weekly session where cs undergrads get the ground reality:
-- what's shipping on twitter/github right now
-- how to actually use AI tools to build things
+- what ships on twitter/github right now
+- how to use AI tools to build things
 - how to form teams and compete in hackathons
 - how to think like a builder, not just a student
 
@@ -48,4 +48,4 @@ noise is the feed. signal is the team.
 
 run sessions consistently enough that companies like Anthropic notice and bring official ambassador/campus programs here.
 
-**ohm.** — x.com/ohmdreams
+**ohm.** x.com/ohmdreams
